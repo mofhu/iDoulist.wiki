@@ -1,7 +1,9 @@
 #20150429
 
 ##Frank hu
+
 三句话:
+
 1. 做了什么?
 
   - a discuss with classmate
