@@ -5,7 +5,7 @@
 3. 发现 bug 等时先建立 issue, 同时可用微信通知相关人.
 
 详细内容：
-[Frank Hu's book](https://github.com/Frank-the-Obscure/pythoncamp0/blob/master/source/week6/team-work.md)
+[Book Chapter by Frank](https://github.com/Frank-the-Obscure/pythoncamp0/blob/master/source/week6/team-work.md)
 
 秘密参考文件:
 [廖雪峰 Git 教程分支管理一节](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000/0013743862006503a1c5bf5a783434581661a3cc2084efa000)
