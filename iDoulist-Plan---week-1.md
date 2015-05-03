@@ -13,12 +13,14 @@
     - 具体到本周的原型: 分为 input/process/output/UI 四个部分实现
     - 对于功能 0 给出具体的实现思路及各部分之间的接口:
       - UI: 
-        - i: 用户的命令行输入: url 给出适当的提示 / 高阶版: 图形界面的输入框
-        - p: 新建一个字符串变量 `input_doulist = http://www.douban.com/doulist/38390646/`
-        - o: `input_doulist`
+        - i: 用户的命令行输入 url 给出适当的提示 如:`http://www.douban.com/doulist/38390646/` 
+        - p: 在用户回车确认输入之后, 新建一个字符串变量 `input_doulist = http://www.douban.com/doulist/38390646/`
+        - o1: `input_doulist`
+        - o2: 程序运行后, 提示输出为 `iDoulist.md`/输出到命令行
+        - 高阶版: 图形界面的输入框, 用按钮来完成确认输入功能
       - input: 
-        - i: 单个合法豆瓣豆列 url `http://www.douban.com/doulist/38390646/`
-        - p: 抓取豆列中的书籍的 urls `http://book.douban.com/subject/1139336/, http://book.douban.com/subject/25724948/`
+        - i: 单个合法豆瓣豆列 url `input_doulist`
+        - p: **抓取**豆列中的书籍的 urls `http://book.douban.com/subject/1139336/, http://book.douban.com/subject/25724948/`
         - o: 输出书籍 urls 至一个列表对象 `list = ['http://www.douban.com/doulist/38390646/', 'http://book.douban.com/subject/25724948/']
       - process: 
         - i: `list`
