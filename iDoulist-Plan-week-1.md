@@ -26,7 +26,7 @@
       - input: 
         - i: 单个合法豆瓣豆列 url `input_doulist`
         - p: **抓取**豆列中的书籍的 urls `http://book.douban.com/subject/1139336/, http://book.douban.com/subject/25724948/`
-        - o: 输出书籍 urls 至一个列表对象 `list = ['http://www.douban.com/doulist/38390646/', 'http://book.douban.com/subject/25724948/']
+        - o: 输出书籍 urls 至一个列表对象 `list = ['http://www.douban.com/doulist/38390646/', 'http://book.douban.com/subject/25724948/']`
         - 预计这个坑最大, 最好使用一个体量适合 Frank Hu 42分钟水平的微型抓取库
         - 高阶版: 含多页内容的单个豆列 特殊豆列:已读/想读
       - process: 
