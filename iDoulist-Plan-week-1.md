@@ -11,6 +11,8 @@
     - ![prototype](https://github.com/Frank-the-Obscure/iDoulist/blob/master/iDoulist-prototype.png)
     - [iDoulist 协作建议](https://github.com/Frank-the-Obscure/iDoulist/wiki/iDoulist-%E5%8D%8F%E4%BD%9C%E5%BB%BA%E8%AE%AE)
     - 具体到本周的原型: 分为 input/process/output/UI 四个部分实现
+    - 还需要代码级的协作知识: 调用其他人的代码片段
+  - 技术困难1:功能0-导出豆列内容到文件
     - 对于功能 0 给出具体的实现思路及各部分之间的接口:
       - UI: 
         - i: 用户的命令行输入 url 给出适当的提示 如:`http://www.douban.com/doulist/38390646/` 
@@ -35,8 +37,8 @@
         - i: `new_list = ['http://www.douban.com/doulist/38390646/', 'http://book.douban.com/subject/25724948/']`
         - p: 输出到命令行和/或本地文件: `iDoulist.md/txt`
         - o: `iDoulist.md` 可实现为`http://www.douban.com/doulist/38390646/, http://book.douban.com/subject/25724948/`
-
-  - 技术困难1:功能1-对比两个豆列内容的原型
+        - 天才版: `输出为豆列`
+  - 技术困难2:功能1-对比两个豆列内容的原型
     - UI: 
       - i: 用户的命令行输入两个 url 给出适当的提示 如:`http://www.douban.com/doulist/38390646/, http://www.douban.com/doulist/4184864/`
       - p: 在用户回车确认输入之后, 新建两个字符串变量 `input_doulist1, input_doulist2`
@@ -51,12 +53,16 @@
       - i: `list1/2`
       - p: 新建一个/多个列表对象 `combine_list = list1 + list2`
       - o: `combine_list` 
-      - 高阶版: 可输出两个列表的交/并/差
+      - 高阶版: 可输出两个列表的交/并/差, 实现去重
     - output:
-      - i: `combine_list`
+      - i: `combine_list`等
       - p: 输出到命令行和/或本地文件: `iDoulist.md/txt`
       - o: `iDoulist.md` 可实现为`combine_list, cross_list, list1 - list2, list2 - list1`
 
 - 规划:
-    - 周一: 进行..
-    - 周二: 进行
+  - 周一: 进行功能0原型开发, 以各自标准 i/o 文件测试
+  - 周二: 完成功能0原型独立开发
+  - 周三: 进行功能0原型合并测试, 应有最基本原型功能(对于单页豆列可导出正确内容文件); 讨论对后半周计划的调整
+  - 周四: 进行功能1原型开发
+  - 周五: 进行功能1原型合并测试, 应有最基本原型功能(对于两个单页豆列可导出正确合并文件)
+  - 周六: 互助, 探索有什么有趣的坑是值得大伙一起上的; 讨论week2规划
