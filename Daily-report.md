@@ -65,7 +65,7 @@
   - Scrapy 初探
     - 安装并不成功，需要一段时间排查
 		
-2. 明天做什么?
+2. 今天做什么?
 
   - 组内讨论明确项目内容
   - 在大会上做5分钟报告介绍项目
@@ -84,14 +84,14 @@
 
 三句话:
 
-1. 做了什么?
+1. 昨天做了什么?
 
   - a discuss with classmate
   - init this repo
   - modify outline of this project
   - clone to local using SSH key
 
-2. 明天做什么?
+2. 今天计划做什么?
 
   - 继续安利
   - 开始探索功能0(抓取导出豆列信息)
