@@ -29,8 +29,11 @@
    - 功能0process测试，经运行可以输出。
           
           `list1 = ['http://www.douban.com/doulist/38390646/']`
+
           `list2 = ['http://www.douban.com/doulist/39140968/']`
+
           `new_list = list1 + list`
+
           `print new_list `
 
  2. 今天计划完成什么？
