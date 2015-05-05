@@ -26,6 +26,7 @@
    - 完成0504日报，这，嗯算吧
    - git知识简单复习，一点点
    - 功能0process测试，经运行可以输出
+
        `list1 = ['http://www.douban.com/doulist/38390646/']`
        `list2 = ['http://www.douban.com/doulist/39140968/']`
        `new_list = list1 + list2`
