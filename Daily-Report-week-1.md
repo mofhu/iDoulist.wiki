@@ -29,7 +29,7 @@
      ` list1 = ['http://www.douban.com/doulist/38390646/']
        list2 = ['http://www.douban.com/doulist/39140968/']
        new_list = list1 + list2
-       print new_list`
+       print new_list `
  2. 今天计划完成什么？
    - 继续补习python知识（我能说我python作业没有成功运行过，信心太受影响了，配置环境，学习辅助工具学习基本都完成了）
    - 翻看一下scrapy的内容
