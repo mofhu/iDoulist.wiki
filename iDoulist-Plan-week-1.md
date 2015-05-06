@@ -26,7 +26,7 @@
       - input: 
         - i: 单个合法豆瓣豆列 url `input_doulist`
         - p: **抓取**豆列中的书籍的 urls `http://book.douban.com/subject/1139336/, http://book.douban.com/subject/25724948/`
-        - o: 输出书籍 urls 至一个列表对象 `list = ['http://www.douban.com/doulist/38390646/', 'http://book.douban.com/subject/25724948/']`
+        - o: 输出书籍 urls 至一个列表对象 `list = ['http://book.douban.com/subject/1139336/', 'http://book.douban.com/subject/25724948/']`
         - 预计这个坑最大, 最好使用一个体量适合 Frank Hu 42分钟水平的微型抓取库
         - 高阶版: 含多页内容的单个豆列 特殊豆列:已读/想读
       - process: 
@@ -34,9 +34,9 @@
         - p: 新建一个列表对象 `new_list = list`
         - o: `new_list`
       - output:
-        - i: `new_list = ['http://www.douban.com/doulist/38390646/', 'http://book.douban.com/subject/25724948/']`
+        - i: `new_list = ['http://book.douban.com/subject/1139336/', 'http://book.douban.com/subject/25724948/']`
         - p: 输出到命令行和/或本地文件: `iDoulist.md/txt`
-        - o: `iDoulist.md` 可实现为`http://www.douban.com/doulist/38390646/, http://book.douban.com/subject/25724948/`
+        - o: `iDoulist.md` 可实现为`http://book.douban.com/subject/1139336/, http://book.douban.com/subject/25724948/`
         - 天才版: `输出为豆列`
   - 技术困难2:功能1-对比两个豆列内容的原型
     - UI: 
@@ -59,10 +59,18 @@
       - p: 输出到命令行和/或本地文件: `iDoulist.md/txt`
       - o: `iDoulist.md` 可实现为`combine_list, cross_list, list1 - list2, list2 - list1`
 
-- 规划:
+- 规划(20150503):
   - 周一: 进行功能0原型开发, 以各自标准 i/o 文件测试
   - 周二: 完成功能0原型独立开发
   - 周三: 进行功能0原型合并测试, 应有最基本原型功能(对于单页豆列可导出正确内容文件); 讨论对后半周计划的调整
   - 周四: 进行功能1原型开发
   - 周五: 进行功能1原型合并测试, 应有最基本原型功能(对于两个单页豆列可导出正确合并文件)
   - 周六: 互助, 探索有什么有趣的坑是值得大伙一起上的; 讨论week2规划
+
+- 规划(20150506):
+  - 周一: ~~进行功能0原型开发, 以各自标准 i/o 文件测试~~已过……成员沟通
+  - 周二: ~~完成功能0原型独立开发~~已过……成员沟通
+  - 周三: ~~进行功能0原型合并测试, 应有最基本原型功能(对于单页豆列可导出正确内容文件); 讨论对后半周计划的调整~~进行功能0原型开发
+  - 周四: 进行功能0原型开发及合并测试
+  - 周五: 进行功能1原型开发
+  - 周六: 进行功能1原型合并测试, 应有最基本原型功能(对于两个单页豆列可导出正确合并文件)；互助, 探索有什么有趣的坑是值得大伙一起上的; 讨论week2规划
