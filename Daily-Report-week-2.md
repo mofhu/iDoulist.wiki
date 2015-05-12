@@ -8,6 +8,22 @@
 ## 20150511
 ### Frank Hu
 1. 完成了什么: (输出内容地点)
+  - 测试助教 ccq 同学的多页豆列版本, 合并至master (repo)
+  - 初探功能2实现
+    - 豆瓣 api 支持输出到图书已读想读等, 但不支持输出到豆列. 作为一个备选方案 ([豆瓣图书api](http://developers.douban.com/wiki/?title=book_v2))
+    - 直接从豆列网页源码分析如何添加, 没有收获. 暂时搁置此计划
+    - 寻找模拟鼠标键盘操作的库, 发现 `pyautogui`, 初步看应该可以用模拟鼠标键盘操作实现回灌
+    - 安装时进入折腾模式, 发现本地 python 未安装 tk...折腾近一小时仍未搞定
+2. 今天做什么:(输出内容地点)
+  - 折腾好 tk 和 pyautogui (本地)
+  - 探索 function2, 基于 pyautogui (repo)
+  - 和小伙伴们讨论第一行代码的输出 (issues, wechat)
+3. 没完成，问题:
+  - 问题: OSX 10.10.4, 使用 pyenv 安装 python 2.7.9, 发现 tk 模块未正确安装(无法import), 参考 https://github.com/yyuu/pyenv/issues/94, 需要进行两步操作. 想问小伙伴们有经验吗?
+
+## 20150511
+### Frank Hu
+1. 完成了什么: (输出内容地点)
   - 重写 modules, 把各个模块放入各自文件夹中 (repo已推送)
   - 写个人教程 modules. (GitBook)
   - 考虑下周工作内容：整理出初步计划，一个挑战列表供大家领取任务(iDoulist wiki)
