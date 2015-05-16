@@ -5,6 +5,23 @@
 
 建议每日**中午12:00**前更新
 
+## 20150516
+### Frank Hu
+1. 完成了什么: (输出内容地点)
+  - 已有功能的细节调整(repo)
+    - 重写依赖包, function2的说明文档和用户需知(README)
+    - 发现我修改过function0之后, 助教同学写的输出到.md文件会出现一些bug. 修复jinja2 output ([repo commit](https://github.com/Frank-the-Obscure/iDoulist/commit/a2792d12cb81563dbf4fd3f22653c9be64cb4877))
+    - plain text version, 可以不依赖jinja ([repo commit](https://github.com/Frank-the-Obscure/iDoulist/commit/69dd68b14d55fb17983b8774f163dcf4e9b70c32))
+  - 演示(wechat)
+2. 今天做什么:(输出内容地点)
+  - 整理教程: 
+    - QA 总结/小组演示总结
+    - 个人教程： urllib2+re/pyautogui/每日三句话
+  - 考虑下周计划
+3. 没完成，问题:
+  - 目前项目的原型大家在演示之后是否有了更多了解？接下来我们目标主要是让这个原型成为一个实用工具，在应用场景中找到自己的位置。
+  - 所以，请大家一起思考，我们的产品可以用来解决什么实际问题？还需添加什么功能？
+
 ## 20150515
 ### Frank Hu
 1. 完成了什么: (输出内容地点)
