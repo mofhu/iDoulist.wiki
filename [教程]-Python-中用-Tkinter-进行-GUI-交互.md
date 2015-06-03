@@ -1,4 +1,4 @@
-# 用 Tkinter 进行 GUI 交互
+# Python 中用 Tkinter 进行 GUI 交互
 
 ## Outline
 - Tkinter 简介
