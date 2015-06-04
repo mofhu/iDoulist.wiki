@@ -1,4 +1,4 @@
-  
+#[小补充教程] 用 Python 抓取网页的特定内容（想读／已读／读过）
 
 经观察发现，想读、已读、在读(book.douban.com/people/userID/ 后面跟上 wish/collect/do)和普通豆列（www.douban.com/doulist/[0-9]*）的差别主要在于这两种列表当中，长书单的每一页所含链接数不同：豆列是25个，想读等是15个。  
 
