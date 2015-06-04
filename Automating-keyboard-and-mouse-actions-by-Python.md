@@ -1,4 +1,4 @@
-# 用 Python 模拟键盘鼠标操作 - PyAutoGUI
+# [教程] 用 Python 模拟键盘鼠标操作 - PyAutoGUI
 ## Outline
 1. 缘起
 2. PyAutoGUI 超简略入门
