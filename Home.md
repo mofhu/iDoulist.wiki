@@ -2,6 +2,7 @@ Welcome to iDoulist wiki!
 
 这里的内容包括：
 - [项目整体规划](https://github.com/Frank-the-Obscure/iDoulist/wiki/iDoulist-Plan-Outline)
+- [产品最终演示纪要](https://github.com/Frank-the-Obscure/iDoulist/wiki/iDoulist-show)
 - 小组教程
   - [用 Python 抓取网页的特定内容 - Urllib 和 正则表达式](https://github.com/Frank-the-Obscure/iDoulist/wiki/Getting-input-from-website-using-python)
   - [用 Python 模拟键盘鼠标操作 - PyAutoGUI](https://github.com/Frank-the-Obscure/iDoulist/wiki/Automating-keyboard-and-mouse-actions-by-Python)
