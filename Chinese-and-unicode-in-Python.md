@@ -1,4 +1,4 @@
-# Chinese & unicode in Python
+# [教程] 中文和 unicode 编码在 Python 中的处理细节
 
 ## outline
 - 中文元素编码引起的列表输出问题
