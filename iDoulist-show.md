@@ -25,7 +25,7 @@ Frank Hu 同学第一次在邮件列表当中 po 出了自己产品的第一个�
 
 （当然，若再向前追溯，可以退回4月25日，Frank童鞋在邮件列表率先发话，开始了长达数天的邮件列表、拉群安利，并逐渐清晰了自己项目的轮廓。）   
      
-![原型Figure](https://github.com/Frank-the-Obscure/iDoulist/blob/master/misc/iDoulist-begin.png)
+![iDoulist prototype](https://github.com/Frank-the-Obscure/iDoulist/blob/master/misc/idoulist-begin.png)
 
 一个月之后，他和他的小伙伴们的成果是:
 
