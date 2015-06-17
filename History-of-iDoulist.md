@@ -1,4 +1,6 @@
-# 开发历史
+# 开发历程小记
+
+![iDoulist History](https://github.com/Frank-the-Obscure/iDoulist/blob/master/misc/idoulist-history.png)
 
 - 20150428 产品原型图(mailing list)
 - 20150429 initial commit
