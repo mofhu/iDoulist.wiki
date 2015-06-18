@@ -9,11 +9,11 @@
 
 1. 豆列 [开智群暗号](http://www.douban.com/doulist/37824197/)
 
-    - ![tag-cloud-openmind](https://github.com/Frank-the-Obscure/iDoulist/tree/master/misc/tag-cloud-openmind.png)
+    - ![tag-cloud-openmind](https://github.com/Frank-the-Obscure/iDoulist/blob/master/misc/tag-cloud-openmind.png)
 
 2. 豆列 [『只读经典』思考的技术与艺术（原“学会思考”）](http://www.douban.com/doulist/127649/)
 
-    - ![tag-cloud-pongba](https://github.com/Frank-the-Obscure/iDoulist/tree/master/misc/tag-cloud-pongba.png)
+    - ![tag-cloud-pongba](https://github.com/Frank-the-Obscure/iDoulist/blob/master/misc/tag-cloud-pongba.png)
 
 使用细节:
 - 需要替换 `iDoulist/output/output_tag_cloud.py` 中的字体目录(line 66)和字体名称(line 74)
