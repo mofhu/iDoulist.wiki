@@ -1,15 +1,21 @@
 Welcome to iDoulist wiki!
 
 这里的内容包括：
-- [项目整体规划](https://github.com/Frank-the-Obscure/iDoulist/wiki/iDoulist-Plan-Outline)
-- [产品最终演示纪要](https://github.com/Frank-the-Obscure/iDoulist/wiki/iDoulist-show)
-- 小组教程
+- iDoulist 用户手册
+  - [iDoulist 用户手册: 如何导出到本地?](https://github.com/Frank-the-Obscure/iDoulist/wiki/iDoulist-Guide:-how-to-output-locally)
+  - [iDoulist 用户手册: 如何导出到豆列?](https://github.com/Frank-the-Obscure/iDoulist/wiki/iDoulist-Guide:-how-to-output-to-Doulist)
+  - [iDoulist 用户手册: 如何生成豆列标签云?](https://github.com/Frank-the-Obscure/iDoulist/wiki/iDoulist-Guide:-how-to-generate-tag-cloud)
+- [iDoulist 开发者文档](https://github.com/Frank-the-Obscure/iDoulist/wiki/iDoulist-for-Developers)
+
+- 小组教程   
   - [用 Python 抓取网页的特定内容 - Urllib 和 正则表达式](https://github.com/Frank-the-Obscure/iDoulist/wiki/Getting-input-from-website-using-python)
   - [用 Python 模拟键盘鼠标操作 - PyAutoGUI](https://github.com/Frank-the-Obscure/iDoulist/wiki/Automating-keyboard-and-mouse-actions-by-Python)
   - [用 Python 进行标签云可视化](https://github.com/Frank-the-Obscure/iDoulist/wiki/Drawing-word-cloud-by-Python)
   - [中文和 unicode 编码在 Python 中的处理细节](https://github.com/Frank-the-Obscure/iDoulist/wiki/Chinese-and-unicode-in-Python)
   - [Python 中用 Tkinter 进行 GUI 交互](https://github.com/Frank-the-Obscure/iDoulist/wiki/Building-GUI-using-Tkinter)
   - [用 Python 抓取网页的特定内容（想读／已读／读过）](https://github.com/Frank-the-Obscure/iDoulist/wiki/Get-input-from-other-source)
+- [项目整体规划](https://github.com/Frank-the-Obscure/iDoulist/wiki/iDoulist-Plan-Outline)
+- [产品最终演示纪要](https://github.com/Frank-the-Obscure/iDoulist/wiki/iDoulist-show)
 - [项目历史](https://github.com/Frank-the-Obscure/iDoulist/wiki/History-of-iDoulist)
 
 ---
