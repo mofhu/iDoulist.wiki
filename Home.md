@@ -11,6 +11,9 @@ Welcome to iDoulist wiki!
   - [Python 中用 Tkinter 进行 GUI 交互](https://github.com/Frank-the-Obscure/iDoulist/wiki/Building-GUI-using-Tkinter)
   - [用 Python 抓取网页的特定内容（想读／已读／读过）](https://github.com/Frank-the-Obscure/iDoulist/wiki/Get-input-from-other-source)
 - [项目历史](https://github.com/Frank-the-Obscure/iDoulist/wiki/History-of-iDoulist)
+
+---
+### 开发历程存档
 - 小组每周计划
   - [iDoulist Plan week1](https://github.com/Frank-the-Obscure/iDoulist/wiki/iDoulist-Plan-week-1)
   - [iDoulist Plan week2](https://github.com/Frank-the-Obscure/iDoulist/wiki/iDoulist-Plan-week-2)
