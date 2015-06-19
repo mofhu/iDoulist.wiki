@@ -6,6 +6,7 @@
 
 导入豆列 http://www.douban.com/doulist/38390646/  
 导入后, iDoulist 显示两本图书已存(20150619访问)
+![Book listed in iDoulist](https://github.com/Frank-the-Obscure/iDoulist/blob/master/misc/output-CLI.png)
 
 点击`输出到命令行`, 命令行输出为:
 ```
